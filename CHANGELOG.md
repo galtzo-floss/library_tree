@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.0.1] - 2026-12-06
+
+- TAG: [v1.0.1][1.0.1t]
+- COVERAGE: 100.00% -- 95/95 lines in 5 files
+- BRANCH COVERAGE: 100.00% -- 10/10 branches in 5 files
+- 93.94% documented
+
+### Added
+
 - kettle-jem-template-20260720-005 - README Support & Community links now
   include RubyForum.
 - kettle-jem-template-20260726-001 - Projects now include YARD lint
@@ -76,8 +95,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -129,16 +146,19 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
 
-### Security
-
 ## [1.0.0] - 2025-08-12
+
 - TAG: [v1.0.0][1.0.0t]
 - COVERAGE: 100.00% -- 94/94 lines in 5 files
 - BRANCH COVERAGE: 100.00% -- 10/10 branches in 5 files
 - 93.75% documented
+
 ### Added
+
 - Initial release
 
-[Unreleased]: https://gitlab.com/galtzo-floss/library_tree/-/compare/v1.0.0...main
-[1.0.0]: https://gitlab.com/galtzo-floss/library_tree/-/compare/e07550dfecf0719a91a03b9fbd29b97c3471b1d8...v1.0.0
-[1.0.0t]: https://gitlab.com/galtzo-floss/library_tree/-/tags/v1.0.0
+[Unreleased]: https://github.com/galtzo-floss/library_tree/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/galtzo-floss/library_tree/compare/v1.0.0...v1.0.1
+[1.0.1t]: https://github.com/galtzo-floss/library_tree/releases/tag/v1.0.1
+[1.0.0]: https://github.com/galtzo-floss/library_tree/compare/e07550dfecf0719a91a03b9fbd29b97c3471b1d8...v1.0.0
+[1.0.0t]: https://github.com/galtzo-floss/library_tree/releases/tag/v1.0.0
